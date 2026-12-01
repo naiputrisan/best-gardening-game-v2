@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunny Acres — a gardening game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1c4d2e; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #wrap { width: 1280px; margin: 0 auto; }
+  canvas { display: block; width: 1280px; height: 720px; }
+  #status { color: #d3f9d8; font-size: 13px; padding: 8px 12px; }
+  #help { color: #a5d8ff; font-size: 13px; padding: 0 12px 12px; line-height: 1.5; }
+  #help b { color: #fff; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="status">Loading Sunny Acres…</div>
+  <div id="help">
+    <b>How to play:</b> pick a seed packet (keys 1–5) and click an empty bed to plant.
+    Water with the can (6), pick ripe crops with the hand (7), clear dead plants with the
+    shovel (8). Sell the harvest (S) and earn <b>150 coins in 28 days</b> to win.
+    Rain waters beds for free; a bed left dry for 2 days withers. Crops pay 1.5× in
+    their favourite season — watch the calendar on top. N skips to the next day, R restarts.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
